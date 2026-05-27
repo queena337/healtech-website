@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>HEALTEACH | Fitness & Wellness for Women & Men</title>
+    <!-- Font Awesome & Google Fonts -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- SIDEBAR VERTICAL -->
+    <aside class="sidebar">
+        <div class="logo">
+            <i class="fas fa-heartbeat"></i>
+            <i class="fas fa-microchip"></i>
+            <h1>HEALTECH</h1>
+        </div>
+        
+        <div class="nav-links">
+            <a href="#" data-page="beranda" class="active">
+                <i class="fas fa-home"></i>
+                <span>Beranda</span>
+            </a>
+            <a href="#" data-page="wanita">
+                <i class="fas fa-female"></i>
+                <span>Program Wanita</span>
+            </a>
+            <a href="#" data-page="pria">
+                <i class="fas fa-male"></i>
+                <span>Program Pria</span>
+            </a>
+            <a href="#" data-page="otot">
+                <i class="fas fa-dumbbell"></i>
+                <span>Gerakan Otot</span>
+            </a>
+            <a href="#" data-page="rencana">
+                <i class="fas fa-calendar"></i>
+                <span>Rencana</span>
+            </a>
+            <a href="#" data-page="profil">
+                <i class="fas fa-user"></i>
+                <span>Profil Saya</span>
+            </a>
+        </div>
+        
+        <div class="nav-icons">
+            <button id="searchBtn"><i class="fas fa-search"></i></button>
+            <button id="notifBtn"><i class="fas fa-bell"></i></button>
+            <div class="avatar-placeholder" id="avatarBtn">
+                <i class="fas fa-user-circle"></i>
+            </div>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT AREA - Dinamis -->
+    <main class="main-content" id="mainContent">
+        <div class="page-container" id="dynamicPage"></div>
+    </main>
+
+    <!-- Modal untuk detail latihan -->
+    <div id="workoutModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
